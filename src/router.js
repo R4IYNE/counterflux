@@ -29,6 +29,7 @@ export const ROUTE_MAP = {
   '/thousand-year-storm': 'thousand-year-storm',
   '/preordain': 'preordain',
   '/vandalblast': 'vandalblast',
+  '/scan': 'scan',
 };
 
 /**
@@ -41,6 +42,7 @@ const screenLoaders = {
   '/thousand-year-storm': () => import('./screens/thousand-year.js'),
   '/preordain': () => import('./screens/preordain.js'),
   '/vandalblast': () => import('./screens/vandalblast.js'),
+  '/scan': () => import('./screens/scan.js'),
 };
 
 /**

@@ -180,6 +180,10 @@ export function renderAddCardPanel() {
             onmouseenter="this.style.background='var(--color-background)'"
             onmouseleave="this.style.background='var(--color-surface-hover)'"
           >MASS ENTRY</button>
+          <button
+            @click="window.location.hash = '#/scan'"
+            style="flex: 1; min-width: 120px; padding: 8px 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.15em; color: var(--color-text-primary); background: var(--color-surface-hover); border: 1px solid var(--color-border-ghost); cursor: pointer; text-transform: uppercase;"
+          >SCAN CARDS</button>
         </div>
 
         <!-- Search input + dropdown (260516-vp4: moved from body to header so

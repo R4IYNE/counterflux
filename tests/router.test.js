@@ -59,7 +59,7 @@ describe('Router configuration', () => {
     expect(mod.ROUTE_MAP['/epic-experiment']).toBe('epic-experiment');
   });
 
-  it('all 6 routes are defined', async () => {
+  it('all 7 routes are defined', async () => {
     const mod = await import('../src/router.js');
     const routes = Object.keys(mod.ROUTE_MAP);
     expect(routes).toContain('/');
@@ -68,7 +68,8 @@ describe('Router configuration', () => {
     expect(routes).toContain('/thousand-year-storm');
     expect(routes).toContain('/preordain');
     expect(routes).toContain('/vandalblast');
-    expect(routes).toHaveLength(6);
+    expect(routes).toContain('/scan');
+    expect(routes).toHaveLength(7);
   });
 });
 
